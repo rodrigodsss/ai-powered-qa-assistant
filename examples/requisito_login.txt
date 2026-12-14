@@ -1,0 +1,7 @@
+Funcionalidade: autenticação de usuário
+
+O sistema deve permitir que usuários cadastrados acessem uma área restrita por meio de e-mail e senha.
+Quando as credenciais forem válidas e a conta estiver ativa, o sistema deve autenticar o usuário.
+Quando a senha estiver incorreta, o sistema deve negar o acesso e apresentar uma mensagem de erro.
+Os campos de e-mail e senha são obrigatórios.
+O sistema não deve exibir informações sensíveis na mensagem de erro.
